@@ -407,7 +407,7 @@ wheels = [
 ]
 
 [[package]]
-name = "data-agent-v2"
+name = "data-agent"
 version = "0.1.0"
 source = { virtual = "." }
 dependencies = [

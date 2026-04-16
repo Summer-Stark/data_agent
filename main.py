@@ -20,7 +20,7 @@ async def add_process_time_header(request: Request, call_next):
     request_id_ctx_var.set(uuid.uuid4())
     # 调用路径函数
     response = await call_next(request)
-    # 调用路径函数之后
+    # 调用路径函数之后gi
     return response
 
 

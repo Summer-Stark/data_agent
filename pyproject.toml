@@ -1,5 +1,5 @@
 [project]
-name = "data-agent_v2"
+name = "data-agent"
 version = "0.1.0"
 description = "Add your description here"
 requires-python = ">=3.12"
@@ -25,5 +25,5 @@ dependencies = [
 
 [tool.uv.workspace]
 members = [
-    "data_agent_v2",
+    "data_agent",
 ]
