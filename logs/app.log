@@ -1,0 +1,209 @@
+2026-04-14 16:26:07.125 | INFO     | request_id - 1 | app.services.meta_knowledge_service:build:229 - 加载配置文件
+2026-04-14 16:28:38.688 | INFO     | request_id - 1 | app.services.meta_knowledge_service:build:229 - 加载配置文件
+2026-04-14 16:40:30.238 | INFO     | request_id - 1 | app.services.meta_knowledge_service:build:229 - 加载配置文件
+2026-04-14 16:50:26.403 | INFO     | request_id - 1 | app.services.meta_knowledge_service:build:229 - 加载配置文件
+2026-04-14 16:51:17.320 | INFO     | request_id - 1 | app.services.meta_knowledge_service:build:229 - 加载配置文件
+2026-04-14 16:52:12.901 | INFO     | request_id - 1 | app.services.meta_knowledge_service:build:229 - 加载配置文件
+2026-04-14 16:52:12.968 | INFO     | request_id - 1 | app.services.meta_knowledge_service:build:234 - 保存表信息到meta数据库
+2026-04-14 16:52:46.514 | INFO     | request_id - 1 | app.services.meta_knowledge_service:build:238 - 为字段信息建立向量索引
+2026-04-14 17:04:19.153 | INFO     | request_id - 1 | app.services.meta_knowledge_service:build:229 - 加载配置文件
+2026-04-14 17:10:27.274 | INFO     | request_id - 1 | app.services.meta_knowledge_service:build:229 - 加载配置文件
+2026-04-14 17:10:27.356 | INFO     | request_id - 1 | app.services.meta_knowledge_service:build:234 - 保存表信息到meta数据库
+2026-04-14 17:11:03.813 | INFO     | request_id - 1 | app.services.meta_knowledge_service:build:238 - 为字段信息建立向量索引
+2026-04-14 17:29:11.743 | INFO     | request_id - 1 | app.services.meta_knowledge_service:build:229 - 加载配置文件
+2026-04-14 17:29:12.016 | INFO     | request_id - 1 | app.services.meta_knowledge_service:build:234 - 保存表信息到meta数据库
+2026-04-14 17:29:49.562 | INFO     | request_id - 1 | app.services.meta_knowledge_service:build:229 - 加载配置文件
+2026-04-14 17:30:21.183 | INFO     | request_id - 1 | app.services.meta_knowledge_service:build:229 - 加载配置文件
+2026-04-14 17:30:21.243 | INFO     | request_id - 1 | app.services.meta_knowledge_service:build:234 - 保存表信息到meta数据库
+2026-04-14 17:30:49.148 | INFO     | request_id - 1 | app.services.meta_knowledge_service:build:238 - 为字段信息建立向量索引
+2026-04-14 17:30:49.570 | INFO     | request_id - 1 | app.services.meta_knowledge_service:build:242 - 为字段取值建立全文索引
+2026-04-14 17:30:49.588 | INFO     | request_id - 1 | app.services.meta_knowledge_service:build:248 - 保存指标信息到meta数据库
+2026-04-14 17:30:51.970 | INFO     | request_id - 1 | app.services.meta_knowledge_service:build:252 - 为指标信息建立向量索引
+2026-04-14 17:30:51.970 | INFO     | request_id - 1 | app.services.meta_knowledge_service:build:254 - 元数据知识库构建完成
+2026-04-14 17:36:41.795 | INFO     | request_id - 1 | app.services.meta_knowledge_service:build:229 - 加载配置文件
+2026-04-14 17:36:41.875 | INFO     | request_id - 1 | app.services.meta_knowledge_service:build:234 - 保存表信息到meta数据库
+2026-04-14 17:37:05.813 | INFO     | request_id - 1 | app.services.meta_knowledge_service:build:238 - 为字段信息建立向量索引
+2026-04-14 17:37:06.096 | INFO     | request_id - 1 | app.services.meta_knowledge_service:build:242 - 为字段取值建立全文索引
+2026-04-14 17:37:06.111 | INFO     | request_id - 1 | app.services.meta_knowledge_service:build:248 - 保存指标信息到meta数据库
+2026-04-14 17:37:08.409 | INFO     | request_id - 1 | app.services.meta_knowledge_service:build:252 - 为指标信息建立向量索引
+2026-04-14 17:37:08.409 | INFO     | request_id - 1 | app.services.meta_knowledge_service:build:254 - 元数据知识库构建完成
+2026-04-14 20:00:18.810 | INFO     | request_id - 1584a19c-8373-4965-847b-57383aac1ee1 | app.agent.nodes.extract_keywords:extract_keywords:36 - 抽取关键字: ['销量', '统计', '排名', '地区', '统计各地区销量排名前三的商品', '商品']
+2026-04-14 20:00:21.986 | INFO     | request_id - 1584a19c-8373-4965-847b-57383aac1ee1 | app.agent.nodes.recall_column:recall_column:39 - 召回字段信息扩展关键词：['销量', '统计', '排名', '地区', '统计各地区销量排名前三的商品', '商品']
+2026-04-14 20:00:22.231 | INFO     | request_id - 1584a19c-8373-4965-847b-57383aac1ee1 | app.agent.nodes.recall_metric:recall_metric:36 - 召回指标信息扩展关键词：['销量', '统计', '排名', '地区', '统计各地区销量排名前三的商品', '销售量', '销售数量', '商品']
+2026-04-14 20:00:26.566 | INFO     | request_id - 1584a19c-8373-4965-847b-57383aac1ee1 | app.agent.nodes.recall_value:recall_value:36 - 召回字段取值扩展关键词：['销量', '统计', '排名', '地区', '统计各地区销量排名前三的商品', '销量排名前三', '各地区', '商品', '前三']
+2026-04-14 20:00:27.040 | INFO     | request_id - 1584a19c-8373-4965-847b-57383aac1ee1 | app.agent.nodes.recall_value:recall_value:47 - 召回字段取值：['dim_product.brand.三星']
+2026-04-14 20:00:27.270 | INFO     | request_id - 1584a19c-8373-4965-847b-57383aac1ee1 | app.agent.nodes.recall_column:recall_column:53 - 召回字段信息：['fact_order.order_quantity', 'fact_order.order_amount', 'dim_region.region_name', 'dim_region.province', 'dim_region.country', 'dim_product.category', 'dim_product.product_name', 'dim_product.brand']
+2026-04-14 20:00:28.184 | INFO     | request_id - 1584a19c-8373-4965-847b-57383aac1ee1 | app.agent.nodes.recall_metric:recall_metric:48 - 召回指标信息：['GMV']
+2026-04-14 20:00:28.276 | INFO     | request_id - 1584a19c-8373-4965-847b-57383aac1ee1 | app.agent.nodes.merge_retrieved_info:merge_retrieved_info:88 - 合并召回信息: 表信息-['fact_order', 'dim_region', 'dim_product'],指标信息-['GMV']
+2026-04-14 20:00:32.802 | INFO     | request_id - 1584a19c-8373-4965-847b-57383aac1ee1 | app.agent.nodes.filter_table:filter_table:45 - 过滤后的表信息: ['fact_order', 'dim_region', 'dim_product']
+2026-04-14 20:00:41.811 | INFO     | request_id - 1584a19c-8373-4965-847b-57383aac1ee1 | app.agent.nodes.filter_metric:filter_metric:35 - 过滤后的指标: ['GMV']
+2026-04-14 20:00:41.903 | INFO     | request_id - 1584a19c-8373-4965-847b-57383aac1ee1 | app.agent.nodes.add_extra_context:add_extra_context:32 - 额外上下文信息：数据库信息-{'version': '8.0.45', 'dialect': 'mysql'} 日期信息-{'date': '2026-04-14', 'weekday': 'Tuesday', 'quarter': 'Q2'}
+2026-04-14 20:00:45.658 | INFO     | request_id - 1584a19c-8373-4965-847b-57383aac1ee1 | app.agent.nodes.generate_sql:generate_sql:39 - 生成的SQL: SELECT
+  r.region_name,
+  p.product_name,
+  SUM(f.order_quantity) AS total_quantity
+FROM fact_order f
+JOIN dim_region r ON f.region_id = r.region_id
+JOIN dim_product p ON f.product_id = p.product_id
+GROUP BY r.region_name, p.product_name
+QUALIFY ROW_NUMBER() OVER (PARTITION BY r.region_name ORDER BY SUM(f.order_quantity) DESC) <= 3;
+2026-04-14 20:00:45.669 | ERROR    | request_id - 1584a19c-8373-4965-847b-57383aac1ee1 | app.agent.nodes.validate_sql:validate_sql:23 - SQL验证失败: SELECT
+  r.region_name,
+  p.product_name,
+  SUM(f.order_quantity) AS total_quantity
+FROM fact_order f
+JOIN dim_region r ON f.region_id = r.region_id
+JOIN dim_product p ON f.product_id = p.product_id
+GROUP BY r.region_name, p.product_name
+QUALIFY ROW_NUMBER() OVER (PARTITION BY r.region_name ORDER BY SUM(f.order_quantity) DESC) <= 3;
+2026-04-14 20:00:56.935 | INFO     | request_id - 1584a19c-8373-4965-847b-57383aac1ee1 | app.agent.nodes.correct_sql:correct_sql:42 - 校正后的SQL: SELECT
+  region_name,
+  product_name,
+  total_quantity
+FROM (
+  SELECT
+    r.region_name,
+    p.product_name,
+    SUM(f.order_quantity) AS total_quantity,
+    ROW_NUMBER() OVER (PARTITION BY r.region_name ORDER BY SUM(f.order_quantity) DESC) AS rn
+  FROM fact_order f
+  JOIN dim_region r ON f.region_id = r.region_id
+  JOIN dim_product p ON f.product_id = p.product_id
+  GROUP BY r.region_name, p.product_name
+) t
+WHERE rn <= 3;
+2026-04-14 20:00:57.005 | INFO     | request_id - 1584a19c-8373-4965-847b-57383aac1ee1 | app.agent.nodes.execute_sql:execute_sql:21 - 执行SQL结果: [{'region_name': '华东', 'product_name': '奥利奥巧克力夹心饼干', 'total_quantity': Decimal('100')}, {'region_name': '华东', 'product_name': '蒙牛纯牛奶 250ml*12', 'total_quantity': Decimal('45')}, {'region_name': '华东', 'product_name': '乐事原味薯片 150g', 'total_quantity': Decimal('35')}, {'region_name': '华中', 'product_name': '蒙牛纯牛奶 250ml*12', 'total_quantity': Decimal('48')}, {'region_name': '华中', 'product_name': '乐事原味薯片 150g', 'total_quantity': Decimal('20')}, {'region_name': '华中', 'product_name': '雀巢金牌速溶咖啡', 'total_quantity': Decimal('5')}, {'region_name': '华北', 'product_name': '乐事原味薯片 150g', 'total_quantity': Decimal('27')}, {'region_name': '华北', 'product_name': '蒙牛纯牛奶 250ml*12', 'total_quantity': Decimal('24')}, {'region_name': '华北', 'product_name': '雀巢金牌速溶咖啡', 'total_quantity': Decimal('9')}, {'region_name': '华南', 'product_name': '奥利奥巧克力夹心饼干', 'total_quantity': Decimal('48')}, {'region_name': '华南', 'product_name': '乐事原味薯片 150g', 'total_quantity': Decimal('40')}, {'region_name': '华南', 'product_name': '雀巢金牌速溶咖啡', 'total_quantity': Decimal('16')}, {'region_name': '西南', 'product_name': '蒙牛纯牛奶 250ml*12', 'total_quantity': Decimal('56')}, {'region_name': '西南', 'product_name': '奥利奥巧克力夹心饼干', 'total_quantity': Decimal('10')}, {'region_name': '西南', 'product_name': '乐事原味薯片 150g', 'total_quantity': Decimal('9')}]
+2026-04-14 20:09:19.206 | INFO     | request_id - 03e5e04f-5512-4de1-b221-74dc0a130908 | app.agent.nodes.extract_keywords:extract_keywords:36 - 抽取关键字: ['地区', '商品', '统计各地区销量排名前三的商品', '统计', '销量', '排名']
+2026-04-14 20:09:22.652 | INFO     | request_id - 03e5e04f-5512-4de1-b221-74dc0a130908 | app.agent.nodes.recall_metric:recall_metric:36 - 召回指标信息扩展关键词：['地区', '销量排名', '商品', '统计各地区销量排名前三的商品', '统计', '销量', '销售额', '销售量', '排名', '销售排名']
+2026-04-14 20:09:23.920 | INFO     | request_id - 03e5e04f-5512-4de1-b221-74dc0a130908 | app.agent.nodes.recall_value:recall_value:36 - 召回字段取值扩展关键词：['各地区', '地区', '商品', '统计各地区销量排名前三的商品', '统计', '销量', '排名', '排名前三']
+2026-04-14 20:09:24.448 | INFO     | request_id - 03e5e04f-5512-4de1-b221-74dc0a130908 | app.agent.nodes.recall_value:recall_value:47 - 召回字段取值：['dim_product.brand.三星']
+2026-04-14 20:09:25.084 | INFO     | request_id - 03e5e04f-5512-4de1-b221-74dc0a130908 | app.agent.nodes.recall_column:recall_column:39 - 召回字段信息扩展关键词：['地区', '商品', '统计各地区销量排名前三的商品', '统计', '销量', '排名']
+2026-04-14 20:09:27.778 | INFO     | request_id - 03e5e04f-5512-4de1-b221-74dc0a130908 | app.agent.nodes.recall_column:recall_column:53 - 召回字段信息：['dim_region.region_name', 'dim_region.province', 'dim_region.country', 'dim_product.category', 'dim_product.product_name', 'dim_product.brand', 'fact_order.order_quantity', 'fact_order.order_amount']
+2026-04-14 20:09:27.903 | INFO     | request_id - 03e5e04f-5512-4de1-b221-74dc0a130908 | app.agent.nodes.recall_metric:recall_metric:48 - 召回指标信息：['GMV', 'AOV']
+2026-04-14 20:09:27.947 | INFO     | request_id - 03e5e04f-5512-4de1-b221-74dc0a130908 | app.agent.nodes.merge_retrieved_info:merge_retrieved_info:88 - 合并召回信息: 表信息-['dim_region', 'dim_product', 'fact_order'],指标信息-['GMV', 'AOV']
+2026-04-14 20:09:32.661 | INFO     | request_id - 03e5e04f-5512-4de1-b221-74dc0a130908 | app.agent.nodes.filter_metric:filter_metric:35 - 过滤后的指标: ['GMV']
+2026-04-14 20:09:35.281 | INFO     | request_id - 03e5e04f-5512-4de1-b221-74dc0a130908 | app.agent.nodes.filter_table:filter_table:45 - 过滤后的表信息: ['dim_region', 'dim_product', 'fact_order']
+2026-04-14 20:09:35.303 | INFO     | request_id - 03e5e04f-5512-4de1-b221-74dc0a130908 | app.agent.nodes.add_extra_context:add_extra_context:32 - 额外上下文信息：数据库信息-{'version': '8.0.45', 'dialect': 'mysql'} 日期信息-{'date': '2026-04-14', 'weekday': 'Tuesday', 'quarter': 'Q2'}
+2026-04-14 20:09:40.539 | INFO     | request_id - 03e5e04f-5512-4de1-b221-74dc0a130908 | app.agent.nodes.generate_sql:generate_sql:39 - 生成的SQL: SELECT region_name, product_name, sales
+FROM (
+    SELECT dr.region_name,
+           dp.product_name,
+           SUM(fo.order_quantity) AS sales,
+           RANK() OVER (PARTITION BY dr.region_name ORDER BY SUM(fo.order_quantity) DESC) AS rnk
+    FROM fact_order fo
+    JOIN dim_region dr ON fo.region_id = dr.region_id
+    JOIN dim_product dp ON fo.product_id = dp.product_id
+    GROUP BY dr.region_name, dp.product_name
+) t
+WHERE rnk <= 3
+ORDER BY region_name, rnk;
+2026-04-14 20:09:40.566 | INFO     | request_id - 03e5e04f-5512-4de1-b221-74dc0a130908 | app.agent.nodes.validate_sql:validate_sql:19 - SQL验证成功: SELECT region_name, product_name, sales
+FROM (
+    SELECT dr.region_name,
+           dp.product_name,
+           SUM(fo.order_quantity) AS sales,
+           RANK() OVER (PARTITION BY dr.region_name ORDER BY SUM(fo.order_quantity) DESC) AS rnk
+    FROM fact_order fo
+    JOIN dim_region dr ON fo.region_id = dr.region_id
+    JOIN dim_product dp ON fo.product_id = dp.product_id
+    GROUP BY dr.region_name, dp.product_name
+) t
+WHERE rnk <= 3
+ORDER BY region_name, rnk;
+2026-04-14 20:09:40.576 | INFO     | request_id - 03e5e04f-5512-4de1-b221-74dc0a130908 | app.agent.nodes.execute_sql:execute_sql:21 - 执行SQL结果: [{'region_name': '华东', 'product_name': '奥利奥巧克力夹心饼干', 'sales': Decimal('100')}, {'region_name': '华东', 'product_name': '蒙牛纯牛奶 250ml*12', 'sales': Decimal('45')}, {'region_name': '华东', 'product_name': '乐事原味薯片 150g', 'sales': Decimal('35')}, {'region_name': '华中', 'product_name': '蒙牛纯牛奶 250ml*12', 'sales': Decimal('48')}, {'region_name': '华中', 'product_name': '乐事原味薯片 150g', 'sales': Decimal('20')}, {'region_name': '华中', 'product_name': '雀巢金牌速溶咖啡', 'sales': Decimal('5')}, {'region_name': '华北', 'product_name': '乐事原味薯片 150g', 'sales': Decimal('27')}, {'region_name': '华北', 'product_name': '蒙牛纯牛奶 250ml*12', 'sales': Decimal('24')}, {'region_name': '华北', 'product_name': '雀巢金牌速溶咖啡', 'sales': Decimal('9')}, {'region_name': '华北', 'product_name': '奥利奥巧克力夹心饼干', 'sales': Decimal('9')}, {'region_name': '华南', 'product_name': '奥利奥巧克力夹心饼干', 'sales': Decimal('48')}, {'region_name': '华南', 'product_name': '乐事原味薯片 150g', 'sales': Decimal('40')}, {'region_name': '华南', 'product_name': '雀巢金牌速溶咖啡', 'sales': Decimal('16')}, {'region_name': '西南', 'product_name': '蒙牛纯牛奶 250ml*12', 'sales': Decimal('56')}, {'region_name': '西南', 'product_name': '奥利奥巧克力夹心饼干', 'sales': Decimal('10')}, {'region_name': '西南', 'product_name': '乐事原味薯片 150g', 'sales': Decimal('9')}]
+2026-04-14 20:17:03.685 | INFO     | request_id - 2e08b7e5-b1e7-441e-8dba-3493e54ac28d | app.agent.nodes.extract_keywords:extract_keywords:36 - 抽取关键字: ['地区', '商品', '统计各地区销量排名前三的商品', '统计', '销量', '排名']
+2026-04-14 20:17:07.138 | INFO     | request_id - 2e08b7e5-b1e7-441e-8dba-3493e54ac28d | app.agent.nodes.recall_column:recall_column:39 - 召回字段信息扩展关键词：['地区', '商品', '商品名称', '统计各地区销量排名前三的商品', '统计', '销量', '排名']
+2026-04-14 20:17:07.916 | INFO     | request_id - 2e08b7e5-b1e7-441e-8dba-3493e54ac28d | app.agent.nodes.recall_metric:recall_metric:36 - 召回指标信息扩展关键词：['销售数量', '地区', '销量排名', '商品', '统计各地区销量排名前三的商品', '统计', '销量', '销售量', '排名', '销售排名']
+2026-04-14 20:17:09.667 | INFO     | request_id - 2e08b7e5-b1e7-441e-8dba-3493e54ac28d | app.agent.nodes.recall_value:recall_value:36 - 召回字段取值扩展关键词：['各地区', '地区', '商品', '前三', '统计各地区销量排名前三的商品', '统计', '销量', '排名', '排名前三']
+2026-04-14 20:17:09.956 | INFO     | request_id - 2e08b7e5-b1e7-441e-8dba-3493e54ac28d | app.agent.nodes.recall_value:recall_value:47 - 召回字段取值：['dim_product.brand.三星']
+2026-04-14 20:17:11.662 | INFO     | request_id - 2e08b7e5-b1e7-441e-8dba-3493e54ac28d | app.agent.nodes.recall_column:recall_column:53 - 召回字段信息：['dim_region.region_name', 'dim_region.province', 'dim_region.country', 'dim_product.category', 'dim_product.product_name', 'dim_product.brand', 'fact_order.order_quantity', 'fact_order.order_amount']
+2026-04-14 20:17:12.013 | INFO     | request_id - 2e08b7e5-b1e7-441e-8dba-3493e54ac28d | app.agent.nodes.recall_metric:recall_metric:48 - 召回指标信息：['GMV']
+2026-04-14 20:17:12.052 | INFO     | request_id - 2e08b7e5-b1e7-441e-8dba-3493e54ac28d | app.agent.nodes.merge_retrieved_info:merge_retrieved_info:88 - 合并召回信息: 表信息-['dim_region', 'dim_product', 'fact_order'],指标信息-['GMV']
+2026-04-14 20:17:15.603 | INFO     | request_id - 2e08b7e5-b1e7-441e-8dba-3493e54ac28d | app.agent.nodes.filter_metric:filter_metric:35 - 过滤后的指标: ['GMV']
+2026-04-14 20:17:16.602 | INFO     | request_id - 2e08b7e5-b1e7-441e-8dba-3493e54ac28d | app.agent.nodes.filter_table:filter_table:45 - 过滤后的表信息: ['dim_region', 'dim_product', 'fact_order']
+2026-04-14 20:17:16.612 | INFO     | request_id - 2e08b7e5-b1e7-441e-8dba-3493e54ac28d | app.agent.nodes.add_extra_context:add_extra_context:32 - 额外上下文信息：数据库信息-{'version': '8.0.45', 'dialect': 'mysql'} 日期信息-{'date': '2026-04-14', 'weekday': 'Tuesday', 'quarter': 'Q2'}
+2026-04-14 20:17:21.537 | INFO     | request_id - 2e08b7e5-b1e7-441e-8dba-3493e54ac28d | app.agent.nodes.generate_sql:generate_sql:39 - 生成的SQL: SELECT region_name, product_name, total_quantity
+FROM (
+    SELECT r.region_name,
+           p.product_name,
+           SUM(f.order_quantity) AS total_quantity,
+           ROW_NUMBER() OVER (PARTITION BY r.region_name ORDER BY SUM(f.order_quantity) DESC) AS rn
+    FROM fact_order f
+    JOIN dim_region r ON f.region_id = r.region_id
+    JOIN dim_product p ON f.product_id = p.product_id
+    GROUP BY r.region_name, p.product_name
+) t
+WHERE rn <= 3
+ORDER BY region_name, total_quantity DESC
+2026-04-14 20:17:21.549 | INFO     | request_id - 2e08b7e5-b1e7-441e-8dba-3493e54ac28d | app.agent.nodes.validate_sql:validate_sql:19 - SQL验证成功: SELECT region_name, product_name, total_quantity
+FROM (
+    SELECT r.region_name,
+           p.product_name,
+           SUM(f.order_quantity) AS total_quantity,
+           ROW_NUMBER() OVER (PARTITION BY r.region_name ORDER BY SUM(f.order_quantity) DESC) AS rn
+    FROM fact_order f
+    JOIN dim_region r ON f.region_id = r.region_id
+    JOIN dim_product p ON f.product_id = p.product_id
+    GROUP BY r.region_name, p.product_name
+) t
+WHERE rn <= 3
+ORDER BY region_name, total_quantity DESC
+2026-04-14 20:17:21.577 | INFO     | request_id - 2e08b7e5-b1e7-441e-8dba-3493e54ac28d | app.agent.nodes.execute_sql:execute_sql:21 - 执行SQL结果: [{'region_name': '华东', 'product_name': '奥利奥巧克力夹心饼干', 'total_quantity': Decimal('100')}, {'region_name': '华东', 'product_name': '蒙牛纯牛奶 250ml*12', 'total_quantity': Decimal('45')}, {'region_name': '华东', 'product_name': '乐事原味薯片 150g', 'total_quantity': Decimal('35')}, {'region_name': '华中', 'product_name': '蒙牛纯牛奶 250ml*12', 'total_quantity': Decimal('48')}, {'region_name': '华中', 'product_name': '乐事原味薯片 150g', 'total_quantity': Decimal('20')}, {'region_name': '华中', 'product_name': '雀巢金牌速溶咖啡', 'total_quantity': Decimal('5')}, {'region_name': '华北', 'product_name': '乐事原味薯片 150g', 'total_quantity': Decimal('27')}, {'region_name': '华北', 'product_name': '蒙牛纯牛奶 250ml*12', 'total_quantity': Decimal('24')}, {'region_name': '华北', 'product_name': '雀巢金牌速溶咖啡', 'total_quantity': Decimal('9')}, {'region_name': '华南', 'product_name': '奥利奥巧克力夹心饼干', 'total_quantity': Decimal('48')}, {'region_name': '华南', 'product_name': '乐事原味薯片 150g', 'total_quantity': Decimal('40')}, {'region_name': '华南', 'product_name': '雀巢金牌速溶咖啡', 'total_quantity': Decimal('16')}, {'region_name': '西南', 'product_name': '蒙牛纯牛奶 250ml*12', 'total_quantity': Decimal('56')}, {'region_name': '西南', 'product_name': '奥利奥巧克力夹心饼干', 'total_quantity': Decimal('10')}, {'region_name': '西南', 'product_name': '乐事原味薯片 150g', 'total_quantity': Decimal('9')}]
+2026-04-14 20:18:00.740 | INFO     | request_id - 1236057e-f1b1-4d8a-946e-515f96566511 | app.agent.nodes.extract_keywords:extract_keywords:36 - 抽取关键字: ['nihao', 'nihao ']
+2026-04-14 20:18:03.400 | INFO     | request_id - 1236057e-f1b1-4d8a-946e-515f96566511 | app.agent.nodes.recall_metric:recall_metric:36 - 召回指标信息扩展关键词：['nihao', 'nihao ']
+2026-04-14 20:18:03.457 | INFO     | request_id - 1236057e-f1b1-4d8a-946e-515f96566511 | app.agent.nodes.recall_column:recall_column:39 - 召回字段信息扩展关键词：['nihao', 'nihao ']
+2026-04-14 20:18:04.055 | INFO     | request_id - 1236057e-f1b1-4d8a-946e-515f96566511 | app.agent.nodes.recall_value:recall_value:36 - 召回字段取值扩展关键词：['nihao', 'nihao ']
+2026-04-14 20:18:04.084 | INFO     | request_id - 1236057e-f1b1-4d8a-946e-515f96566511 | app.agent.nodes.recall_value:recall_value:47 - 召回字段取值：[]
+2026-04-14 20:18:04.477 | INFO     | request_id - 1236057e-f1b1-4d8a-946e-515f96566511 | app.agent.nodes.recall_column:recall_column:53 - 召回字段信息：[]
+2026-04-14 20:18:04.504 | INFO     | request_id - 1236057e-f1b1-4d8a-946e-515f96566511 | app.agent.nodes.recall_metric:recall_metric:48 - 召回指标信息：[]
+2026-04-14 20:18:04.505 | INFO     | request_id - 1236057e-f1b1-4d8a-946e-515f96566511 | app.agent.nodes.merge_retrieved_info:merge_retrieved_info:88 - 合并召回信息: 表信息-[],指标信息-[]
+2026-04-14 20:18:06.591 | INFO     | request_id - 1236057e-f1b1-4d8a-946e-515f96566511 | app.agent.nodes.filter_metric:filter_metric:35 - 过滤后的指标: []
+2026-04-14 20:18:07.776 | INFO     | request_id - 1236057e-f1b1-4d8a-946e-515f96566511 | app.agent.nodes.filter_table:filter_table:45 - 过滤后的表信息: []
+2026-04-14 20:18:07.783 | INFO     | request_id - 1236057e-f1b1-4d8a-946e-515f96566511 | app.agent.nodes.add_extra_context:add_extra_context:32 - 额外上下文信息：数据库信息-{'version': '8.0.45', 'dialect': 'mysql'} 日期信息-{'date': '2026-04-14', 'weekday': 'Tuesday', 'quarter': 'Q2'}
+2026-04-14 20:18:10.546 | INFO     | request_id - 1236057e-f1b1-4d8a-946e-515f96566511 | app.agent.nodes.generate_sql:generate_sql:39 - 生成的SQL: SELECT 'nihao' AS message;
+2026-04-14 20:18:10.554 | INFO     | request_id - 1236057e-f1b1-4d8a-946e-515f96566511 | app.agent.nodes.validate_sql:validate_sql:19 - SQL验证成功: SELECT 'nihao' AS message;
+2026-04-14 20:18:10.557 | INFO     | request_id - 1236057e-f1b1-4d8a-946e-515f96566511 | app.agent.nodes.execute_sql:execute_sql:21 - 执行SQL结果: [{'message': 'nihao'}]
+2026-04-14 20:26:36.850 | INFO     | request_id - 080614c2-862d-46bb-8d00-7d01c4ca7f98 | app.agent.nodes.extract_keywords:extract_keywords:36 - 抽取关键字: ['销售额', '输出', '地区', '按地区输出销售额']
+2026-04-14 20:26:40.205 | INFO     | request_id - 080614c2-862d-46bb-8d00-7d01c4ca7f98 | app.agent.nodes.recall_metric:recall_metric:36 - 召回指标信息扩展关键词：['营业额', '地区', '按地区输出销售额', '销售额', '销售收入', '交易额', '销售金额', '输出', 'GMV']
+2026-04-14 20:26:40.937 | INFO     | request_id - 080614c2-862d-46bb-8d00-7d01c4ca7f98 | app.agent.nodes.recall_column:recall_column:39 - 召回字段信息扩展关键词：['销售额', '输出', '地区', '按地区输出销售额']
+2026-04-14 20:26:42.727 | INFO     | request_id - 080614c2-862d-46bb-8d00-7d01c4ca7f98 | app.agent.nodes.recall_column:recall_column:53 - 召回字段信息：['fact_order.order_amount', 'fact_order.order_quantity', 'dim_region.region_name', 'dim_region.province', 'dim_region.country']
+2026-04-14 20:26:43.355 | INFO     | request_id - 080614c2-862d-46bb-8d00-7d01c4ca7f98 | app.agent.nodes.recall_metric:recall_metric:48 - 召回指标信息：['GMV', 'AOV']
+2026-04-14 20:26:45.351 | INFO     | request_id - 080614c2-862d-46bb-8d00-7d01c4ca7f98 | app.agent.nodes.recall_value:recall_value:36 - 召回字段取值扩展关键词：['销售额', '输出', '地区', '按地区输出销售额']
+2026-04-14 20:26:45.429 | INFO     | request_id - 080614c2-862d-46bb-8d00-7d01c4ca7f98 | app.agent.nodes.recall_value:recall_value:47 - 召回字段取值：[]
+2026-04-14 20:26:45.461 | INFO     | request_id - 080614c2-862d-46bb-8d00-7d01c4ca7f98 | app.agent.nodes.merge_retrieved_info:merge_retrieved_info:88 - 合并召回信息: 表信息-['fact_order', 'dim_region'],指标信息-['GMV', 'AOV']
+2026-04-14 20:26:47.813 | INFO     | request_id - 080614c2-862d-46bb-8d00-7d01c4ca7f98 | app.agent.nodes.filter_table:filter_table:45 - 过滤后的表信息: ['fact_order', 'dim_region']
+2026-04-14 20:26:48.524 | INFO     | request_id - 080614c2-862d-46bb-8d00-7d01c4ca7f98 | app.agent.nodes.filter_metric:filter_metric:35 - 过滤后的指标: ['GMV']
+2026-04-14 20:26:48.530 | INFO     | request_id - 080614c2-862d-46bb-8d00-7d01c4ca7f98 | app.agent.nodes.add_extra_context:add_extra_context:32 - 额外上下文信息：数据库信息-{'version': '8.0.45', 'dialect': 'mysql'} 日期信息-{'date': '2026-04-14', 'weekday': 'Tuesday', 'quarter': 'Q2'}
+2026-04-14 20:26:51.805 | INFO     | request_id - 080614c2-862d-46bb-8d00-7d01c4ca7f98 | app.agent.nodes.generate_sql:generate_sql:39 - 生成的SQL: SELECT r.region_name AS region_name, SUM(f.order_amount) AS sales_amount
+FROM fact_order f
+JOIN dim_region r ON f.region_id = r.region_id
+GROUP BY r.region_name;
+2026-04-14 20:26:51.814 | INFO     | request_id - 080614c2-862d-46bb-8d00-7d01c4ca7f98 | app.agent.nodes.validate_sql:validate_sql:19 - SQL验证成功: SELECT r.region_name AS region_name, SUM(f.order_amount) AS sales_amount
+FROM fact_order f
+JOIN dim_region r ON f.region_id = r.region_id
+GROUP BY r.region_name;
+2026-04-14 20:26:51.820 | INFO     | request_id - 080614c2-862d-46bb-8d00-7d01c4ca7f98 | app.agent.nodes.execute_sql:execute_sql:21 - 执行SQL结果: [{'region_name': '华南', 'sales_amount': 70202.0}, {'region_name': '华东', 'sales_amount': 107373.0}, {'region_name': '华北', 'sales_amount': 41099.5}, {'region_name': '西南', 'sales_amount': 31528.0}, {'region_name': '华中', 'sales_amount': 28957.0}]
+2026-04-16 16:34:41.883 | INFO     | request_id - 408e6765-65dc-483c-9da5-5a7d7f11a344 | app.agent.nodes.extract_keywords:extract_keywords:36 - 抽取关键字: ['销量top20商品销售额', 'top20', '商品', '销售额', '销量']
+2026-04-16 16:34:46.302 | INFO     | request_id - 408e6765-65dc-483c-9da5-5a7d7f11a344 | app.agent.nodes.recall_metric:recall_metric:36 - 召回指标信息扩展关键词：['销量top20商品销售额', 'top20', '商品', '交易额', '销售额', '销售量', '成交额', '销量', '商品销量']
+2026-04-16 16:34:47.065 | INFO     | request_id - 408e6765-65dc-483c-9da5-5a7d7f11a344 | app.agent.nodes.recall_value:recall_value:36 - 召回字段取值扩展关键词：['销量top20商品销售额', 'top20', '销量top20', '商品', '销售额', '销量', '前20']
+2026-04-16 16:34:47.483 | INFO     | request_id - 408e6765-65dc-483c-9da5-5a7d7f11a344 | app.agent.nodes.recall_value:recall_value:47 - 召回字段取值：[]
+2026-04-16 16:34:48.923 | INFO     | request_id - 408e6765-65dc-483c-9da5-5a7d7f11a344 | app.agent.nodes.recall_column:recall_column:39 - 召回字段信息扩展关键词：['商品名称', '销量top20商品销售额', 'top20', '商品', '销售额', '销量']
+2026-04-16 16:34:52.865 | INFO     | request_id - 408e6765-65dc-483c-9da5-5a7d7f11a344 | app.agent.nodes.recall_metric:recall_metric:48 - 召回指标信息：['GMV', 'AOV']
+2026-04-16 16:34:53.340 | INFO     | request_id - 408e6765-65dc-483c-9da5-5a7d7f11a344 | app.agent.nodes.recall_column:recall_column:53 - 召回字段信息：['dim_product.product_name', 'dim_product.brand', 'fact_order.order_quantity', 'fact_order.order_amount', 'dim_product.category']
+2026-04-16 16:34:53.422 | INFO     | request_id - 408e6765-65dc-483c-9da5-5a7d7f11a344 | app.agent.nodes.merge_retrieved_info:merge_retrieved_info:88 - 合并召回信息: 表信息-['dim_product', 'fact_order'],指标信息-['GMV', 'AOV']
+2026-04-16 16:34:59.176 | INFO     | request_id - 408e6765-65dc-483c-9da5-5a7d7f11a344 | app.agent.nodes.filter_table:filter_table:45 - 过滤后的表信息: ['dim_product', 'fact_order']
+2026-04-16 16:35:00.506 | INFO     | request_id - 408e6765-65dc-483c-9da5-5a7d7f11a344 | app.agent.nodes.filter_metric:filter_metric:35 - 过滤后的指标: ['GMV']
+2026-04-16 16:35:00.550 | INFO     | request_id - 408e6765-65dc-483c-9da5-5a7d7f11a344 | app.agent.nodes.add_extra_context:add_extra_context:32 - 额外上下文信息：数据库信息-{'version': '8.0.45', 'dialect': 'mysql'} 日期信息-{'date': '2026-04-16', 'weekday': 'Thursday', 'quarter': 'Q2'}
+2026-04-16 16:35:05.108 | INFO     | request_id - 408e6765-65dc-483c-9da5-5a7d7f11a344 | app.agent.nodes.generate_sql:generate_sql:39 - 生成的SQL: SELECT d.product_name, SUM(f.order_amount) AS sales_amount
+FROM fact_order f
+JOIN dim_product d ON f.product_id = d.product_id
+GROUP BY d.product_name
+ORDER BY SUM(f.order_quantity) DESC
+LIMIT 20
+2026-04-16 16:35:05.136 | INFO     | request_id - 408e6765-65dc-483c-9da5-5a7d7f11a344 | app.agent.nodes.validate_sql:validate_sql:19 - SQL验证成功: SELECT d.product_name, SUM(f.order_amount) AS sales_amount
+FROM fact_order f
+JOIN dim_product d ON f.product_id = d.product_id
+GROUP BY d.product_name
+ORDER BY SUM(f.order_quantity) DESC
+LIMIT 20
+2026-04-16 16:35:05.145 | INFO     | request_id - 408e6765-65dc-483c-9da5-5a7d7f11a344 | app.agent.nodes.execute_sql:execute_sql:21 - 执行SQL结果: [{'product_name': '蒙牛纯牛奶 250ml*12', 'sales_amount': 915.0}, {'product_name': '奥利奥巧克力夹心饼干', 'sales_amount': 584.5}, {'product_name': '乐事原味薯片 150g', 'sales_amount': 655.0}, {'product_name': '雀巢金牌速溶咖啡', 'sales_amount': 1575.0}, {'product_name': '优衣库 Heattech 保暖夹克', 'sales_amount': 1891.0}, {'product_name': 'iPhone 15 Pro', 'sales_amount': 71992.0}, {'product_name': 'Mate 60 Pro', 'sales_amount': 55992.0}, {'product_name': '李维斯 501 牛仔裤', 'sales_amount': 4792.0}, {'product_name': 'Kindle Paperwhite 电子书', 'sales_amount': 9793.0}, {'product_name': '美的空调 KFR-35GW', 'sales_amount': 22400.0}, {'product_name': '耐克 Air Max 270 运动鞋', 'sales_amount': 5394.0}, {'product_name': 'Galaxy S24 Ultra', 'sales_amount': 56994.0}, {'product_name': '阿迪达斯 Ultraboost 跑鞋', 'sales_amount': 7794.0}, {'product_name': '戴森 V15 吸尘器', 'sales_amount': 32994.0}, {'product_name': 'Instant Pot 多功能电压力锅', 'sales_amount': 5394.0}]

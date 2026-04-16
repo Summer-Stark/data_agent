@@ -1,0 +1,7 @@
+api_keys:
+  - key: "ak-dataagent-demo-2024"
+    name: "demo用户"
+    enabled: true
+  - key: "ak-dataagent-admin-2024"
+    name: "管理员"
+    enabled: true
